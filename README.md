@@ -61,9 +61,9 @@ não são distribuídos.
 ## Notebooks
 
 Os notebooks em `notebooks/` são os Colabs em que as análises foram feitas.
-Eles leem os vídeos e CSVs a partir do Google Drive (`/content/drive/MyDrive/...`),
-então os caminhos da célula de configuração precisam ser ajustados para rodar em
-outro ambiente. As saídas foram limpas para não distribuir quadros dos vídeos.
+Eles leem os vídeos e CSVs a partir do Google Drive. Os caminhos originais foram
+trocados por `/content/drive/MyDrive/SEU_PROJETO/...`, então ajuste a célula de
+configuração de cada notebook antes de rodar. As saídas foram limpas para não distribuir quadros dos vídeos.
 Os resultados do artigo podem ser reproduzidos sem o Drive pelo script abaixo.
 
 ## Como reproduzir
