@@ -1,0 +1,241 @@
+vista,abordagem,real,previsto,n
+frontal,Regras (mistas),profundidade_insuficiente,profundidade_insuficiente,149
+frontal,Regras (mistas),profundidade_insuficiente,inclinacao_tronco,0
+frontal,Regras (mistas),profundidade_insuficiente,calcanhar_elevado,0
+frontal,Regras (mistas),profundidade_insuficiente,valgo_joelho,0
+frontal,Regras (mistas),inclinacao_tronco,profundidade_insuficiente,28
+frontal,Regras (mistas),inclinacao_tronco,inclinacao_tronco,94
+frontal,Regras (mistas),inclinacao_tronco,calcanhar_elevado,0
+frontal,Regras (mistas),inclinacao_tronco,valgo_joelho,0
+frontal,Regras (mistas),calcanhar_elevado,profundidade_insuficiente,0
+frontal,Regras (mistas),calcanhar_elevado,inclinacao_tronco,0
+frontal,Regras (mistas),calcanhar_elevado,calcanhar_elevado,124
+frontal,Regras (mistas),calcanhar_elevado,valgo_joelho,0
+frontal,Regras (mistas),valgo_joelho,profundidade_insuficiente,118
+frontal,Regras (mistas),valgo_joelho,inclinacao_tronco,0
+frontal,Regras (mistas),valgo_joelho,calcanhar_elevado,0
+frontal,Regras (mistas),valgo_joelho,valgo_joelho,0
+frontal,Regras (calibradas),profundidade_insuficiente,profundidade_insuficiente,148
+frontal,Regras (calibradas),profundidade_insuficiente,inclinacao_tronco,0
+frontal,Regras (calibradas),profundidade_insuficiente,calcanhar_elevado,0
+frontal,Regras (calibradas),profundidade_insuficiente,valgo_joelho,1
+frontal,Regras (calibradas),inclinacao_tronco,profundidade_insuficiente,0
+frontal,Regras (calibradas),inclinacao_tronco,inclinacao_tronco,122
+frontal,Regras (calibradas),inclinacao_tronco,calcanhar_elevado,0
+frontal,Regras (calibradas),inclinacao_tronco,valgo_joelho,0
+frontal,Regras (calibradas),calcanhar_elevado,profundidade_insuficiente,0
+frontal,Regras (calibradas),calcanhar_elevado,inclinacao_tronco,0
+frontal,Regras (calibradas),calcanhar_elevado,calcanhar_elevado,124
+frontal,Regras (calibradas),calcanhar_elevado,valgo_joelho,0
+frontal,Regras (calibradas),valgo_joelho,profundidade_insuficiente,28
+frontal,Regras (calibradas),valgo_joelho,inclinacao_tronco,0
+frontal,Regras (calibradas),valgo_joelho,calcanhar_elevado,0
+frontal,Regras (calibradas),valgo_joelho,valgo_joelho,90
+frontal,KNN,profundidade_insuficiente,profundidade_insuficiente,148
+frontal,KNN,profundidade_insuficiente,inclinacao_tronco,0
+frontal,KNN,profundidade_insuficiente,calcanhar_elevado,0
+frontal,KNN,profundidade_insuficiente,valgo_joelho,1
+frontal,KNN,inclinacao_tronco,profundidade_insuficiente,0
+frontal,KNN,inclinacao_tronco,inclinacao_tronco,122
+frontal,KNN,inclinacao_tronco,calcanhar_elevado,0
+frontal,KNN,inclinacao_tronco,valgo_joelho,0
+frontal,KNN,calcanhar_elevado,profundidade_insuficiente,0
+frontal,KNN,calcanhar_elevado,inclinacao_tronco,0
+frontal,KNN,calcanhar_elevado,calcanhar_elevado,124
+frontal,KNN,calcanhar_elevado,valgo_joelho,0
+frontal,KNN,valgo_joelho,profundidade_insuficiente,13
+frontal,KNN,valgo_joelho,inclinacao_tronco,0
+frontal,KNN,valgo_joelho,calcanhar_elevado,0
+frontal,KNN,valgo_joelho,valgo_joelho,105
+frontal,SVM,profundidade_insuficiente,profundidade_insuficiente,147
+frontal,SVM,profundidade_insuficiente,inclinacao_tronco,0
+frontal,SVM,profundidade_insuficiente,calcanhar_elevado,0
+frontal,SVM,profundidade_insuficiente,valgo_joelho,2
+frontal,SVM,inclinacao_tronco,profundidade_insuficiente,0
+frontal,SVM,inclinacao_tronco,inclinacao_tronco,122
+frontal,SVM,inclinacao_tronco,calcanhar_elevado,0
+frontal,SVM,inclinacao_tronco,valgo_joelho,0
+frontal,SVM,calcanhar_elevado,profundidade_insuficiente,0
+frontal,SVM,calcanhar_elevado,inclinacao_tronco,0
+frontal,SVM,calcanhar_elevado,calcanhar_elevado,124
+frontal,SVM,calcanhar_elevado,valgo_joelho,0
+frontal,SVM,valgo_joelho,profundidade_insuficiente,9
+frontal,SVM,valgo_joelho,inclinacao_tronco,0
+frontal,SVM,valgo_joelho,calcanhar_elevado,0
+frontal,SVM,valgo_joelho,valgo_joelho,109
+frontal,Random Forest,profundidade_insuficiente,profundidade_insuficiente,135
+frontal,Random Forest,profundidade_insuficiente,inclinacao_tronco,0
+frontal,Random Forest,profundidade_insuficiente,calcanhar_elevado,0
+frontal,Random Forest,profundidade_insuficiente,valgo_joelho,14
+frontal,Random Forest,inclinacao_tronco,profundidade_insuficiente,0
+frontal,Random Forest,inclinacao_tronco,inclinacao_tronco,122
+frontal,Random Forest,inclinacao_tronco,calcanhar_elevado,0
+frontal,Random Forest,inclinacao_tronco,valgo_joelho,0
+frontal,Random Forest,calcanhar_elevado,profundidade_insuficiente,0
+frontal,Random Forest,calcanhar_elevado,inclinacao_tronco,0
+frontal,Random Forest,calcanhar_elevado,calcanhar_elevado,124
+frontal,Random Forest,calcanhar_elevado,valgo_joelho,0
+frontal,Random Forest,valgo_joelho,profundidade_insuficiente,11
+frontal,Random Forest,valgo_joelho,inclinacao_tronco,0
+frontal,Random Forest,valgo_joelho,calcanhar_elevado,0
+frontal,Random Forest,valgo_joelho,valgo_joelho,107
+lateral,Regras (mistas),profundidade_insuficiente,profundidade_insuficiente,148
+lateral,Regras (mistas),profundidade_insuficiente,inclinacao_tronco,1
+lateral,Regras (mistas),profundidade_insuficiente,calcanhar_elevado,0
+lateral,Regras (mistas),profundidade_insuficiente,valgo_joelho,0
+lateral,Regras (mistas),inclinacao_tronco,profundidade_insuficiente,0
+lateral,Regras (mistas),inclinacao_tronco,inclinacao_tronco,122
+lateral,Regras (mistas),inclinacao_tronco,calcanhar_elevado,0
+lateral,Regras (mistas),inclinacao_tronco,valgo_joelho,0
+lateral,Regras (mistas),calcanhar_elevado,profundidade_insuficiente,0
+lateral,Regras (mistas),calcanhar_elevado,inclinacao_tronco,0
+lateral,Regras (mistas),calcanhar_elevado,calcanhar_elevado,124
+lateral,Regras (mistas),calcanhar_elevado,valgo_joelho,0
+lateral,Regras (mistas),valgo_joelho,profundidade_insuficiente,7
+lateral,Regras (mistas),valgo_joelho,inclinacao_tronco,111
+lateral,Regras (mistas),valgo_joelho,calcanhar_elevado,0
+lateral,Regras (mistas),valgo_joelho,valgo_joelho,0
+lateral,Regras (calibradas),profundidade_insuficiente,profundidade_insuficiente,149
+lateral,Regras (calibradas),profundidade_insuficiente,inclinacao_tronco,0
+lateral,Regras (calibradas),profundidade_insuficiente,calcanhar_elevado,0
+lateral,Regras (calibradas),profundidade_insuficiente,valgo_joelho,0
+lateral,Regras (calibradas),inclinacao_tronco,profundidade_insuficiente,0
+lateral,Regras (calibradas),inclinacao_tronco,inclinacao_tronco,122
+lateral,Regras (calibradas),inclinacao_tronco,calcanhar_elevado,0
+lateral,Regras (calibradas),inclinacao_tronco,valgo_joelho,0
+lateral,Regras (calibradas),calcanhar_elevado,profundidade_insuficiente,0
+lateral,Regras (calibradas),calcanhar_elevado,inclinacao_tronco,0
+lateral,Regras (calibradas),calcanhar_elevado,calcanhar_elevado,124
+lateral,Regras (calibradas),calcanhar_elevado,valgo_joelho,0
+lateral,Regras (calibradas),valgo_joelho,profundidade_insuficiente,23
+lateral,Regras (calibradas),valgo_joelho,inclinacao_tronco,88
+lateral,Regras (calibradas),valgo_joelho,calcanhar_elevado,7
+lateral,Regras (calibradas),valgo_joelho,valgo_joelho,0
+lateral,KNN,profundidade_insuficiente,profundidade_insuficiente,149
+lateral,KNN,profundidade_insuficiente,inclinacao_tronco,0
+lateral,KNN,profundidade_insuficiente,calcanhar_elevado,0
+lateral,KNN,profundidade_insuficiente,valgo_joelho,0
+lateral,KNN,inclinacao_tronco,profundidade_insuficiente,0
+lateral,KNN,inclinacao_tronco,inclinacao_tronco,122
+lateral,KNN,inclinacao_tronco,calcanhar_elevado,0
+lateral,KNN,inclinacao_tronco,valgo_joelho,0
+lateral,KNN,calcanhar_elevado,profundidade_insuficiente,0
+lateral,KNN,calcanhar_elevado,inclinacao_tronco,0
+lateral,KNN,calcanhar_elevado,calcanhar_elevado,124
+lateral,KNN,calcanhar_elevado,valgo_joelho,0
+lateral,KNN,valgo_joelho,profundidade_insuficiente,0
+lateral,KNN,valgo_joelho,inclinacao_tronco,0
+lateral,KNN,valgo_joelho,calcanhar_elevado,0
+lateral,KNN,valgo_joelho,valgo_joelho,118
+lateral,SVM,profundidade_insuficiente,profundidade_insuficiente,149
+lateral,SVM,profundidade_insuficiente,inclinacao_tronco,0
+lateral,SVM,profundidade_insuficiente,calcanhar_elevado,0
+lateral,SVM,profundidade_insuficiente,valgo_joelho,0
+lateral,SVM,inclinacao_tronco,profundidade_insuficiente,0
+lateral,SVM,inclinacao_tronco,inclinacao_tronco,122
+lateral,SVM,inclinacao_tronco,calcanhar_elevado,0
+lateral,SVM,inclinacao_tronco,valgo_joelho,0
+lateral,SVM,calcanhar_elevado,profundidade_insuficiente,0
+lateral,SVM,calcanhar_elevado,inclinacao_tronco,0
+lateral,SVM,calcanhar_elevado,calcanhar_elevado,124
+lateral,SVM,calcanhar_elevado,valgo_joelho,0
+lateral,SVM,valgo_joelho,profundidade_insuficiente,0
+lateral,SVM,valgo_joelho,inclinacao_tronco,0
+lateral,SVM,valgo_joelho,calcanhar_elevado,0
+lateral,SVM,valgo_joelho,valgo_joelho,118
+lateral,Random Forest,profundidade_insuficiente,profundidade_insuficiente,149
+lateral,Random Forest,profundidade_insuficiente,inclinacao_tronco,0
+lateral,Random Forest,profundidade_insuficiente,calcanhar_elevado,0
+lateral,Random Forest,profundidade_insuficiente,valgo_joelho,0
+lateral,Random Forest,inclinacao_tronco,profundidade_insuficiente,0
+lateral,Random Forest,inclinacao_tronco,inclinacao_tronco,122
+lateral,Random Forest,inclinacao_tronco,calcanhar_elevado,0
+lateral,Random Forest,inclinacao_tronco,valgo_joelho,0
+lateral,Random Forest,calcanhar_elevado,profundidade_insuficiente,0
+lateral,Random Forest,calcanhar_elevado,inclinacao_tronco,0
+lateral,Random Forest,calcanhar_elevado,calcanhar_elevado,124
+lateral,Random Forest,calcanhar_elevado,valgo_joelho,0
+lateral,Random Forest,valgo_joelho,profundidade_insuficiente,0
+lateral,Random Forest,valgo_joelho,inclinacao_tronco,0
+lateral,Random Forest,valgo_joelho,calcanhar_elevado,0
+lateral,Random Forest,valgo_joelho,valgo_joelho,118
+combinada,Regras (mistas),profundidade_insuficiente,profundidade_insuficiente,148
+combinada,Regras (mistas),profundidade_insuficiente,inclinacao_tronco,1
+combinada,Regras (mistas),profundidade_insuficiente,calcanhar_elevado,0
+combinada,Regras (mistas),profundidade_insuficiente,valgo_joelho,0
+combinada,Regras (mistas),inclinacao_tronco,profundidade_insuficiente,0
+combinada,Regras (mistas),inclinacao_tronco,inclinacao_tronco,122
+combinada,Regras (mistas),inclinacao_tronco,calcanhar_elevado,0
+combinada,Regras (mistas),inclinacao_tronco,valgo_joelho,0
+combinada,Regras (mistas),calcanhar_elevado,profundidade_insuficiente,0
+combinada,Regras (mistas),calcanhar_elevado,inclinacao_tronco,0
+combinada,Regras (mistas),calcanhar_elevado,calcanhar_elevado,124
+combinada,Regras (mistas),calcanhar_elevado,valgo_joelho,0
+combinada,Regras (mistas),valgo_joelho,profundidade_insuficiente,0
+combinada,Regras (mistas),valgo_joelho,inclinacao_tronco,3
+combinada,Regras (mistas),valgo_joelho,calcanhar_elevado,0
+combinada,Regras (mistas),valgo_joelho,valgo_joelho,115
+combinada,Regras (calibradas),profundidade_insuficiente,profundidade_insuficiente,149
+combinada,Regras (calibradas),profundidade_insuficiente,inclinacao_tronco,0
+combinada,Regras (calibradas),profundidade_insuficiente,calcanhar_elevado,0
+combinada,Regras (calibradas),profundidade_insuficiente,valgo_joelho,0
+combinada,Regras (calibradas),inclinacao_tronco,profundidade_insuficiente,0
+combinada,Regras (calibradas),inclinacao_tronco,inclinacao_tronco,122
+combinada,Regras (calibradas),inclinacao_tronco,calcanhar_elevado,0
+combinada,Regras (calibradas),inclinacao_tronco,valgo_joelho,0
+combinada,Regras (calibradas),calcanhar_elevado,profundidade_insuficiente,0
+combinada,Regras (calibradas),calcanhar_elevado,inclinacao_tronco,0
+combinada,Regras (calibradas),calcanhar_elevado,calcanhar_elevado,124
+combinada,Regras (calibradas),calcanhar_elevado,valgo_joelho,0
+combinada,Regras (calibradas),valgo_joelho,profundidade_insuficiente,0
+combinada,Regras (calibradas),valgo_joelho,inclinacao_tronco,2
+combinada,Regras (calibradas),valgo_joelho,calcanhar_elevado,0
+combinada,Regras (calibradas),valgo_joelho,valgo_joelho,116
+combinada,KNN,profundidade_insuficiente,profundidade_insuficiente,149
+combinada,KNN,profundidade_insuficiente,inclinacao_tronco,0
+combinada,KNN,profundidade_insuficiente,calcanhar_elevado,0
+combinada,KNN,profundidade_insuficiente,valgo_joelho,0
+combinada,KNN,inclinacao_tronco,profundidade_insuficiente,0
+combinada,KNN,inclinacao_tronco,inclinacao_tronco,122
+combinada,KNN,inclinacao_tronco,calcanhar_elevado,0
+combinada,KNN,inclinacao_tronco,valgo_joelho,0
+combinada,KNN,calcanhar_elevado,profundidade_insuficiente,0
+combinada,KNN,calcanhar_elevado,inclinacao_tronco,0
+combinada,KNN,calcanhar_elevado,calcanhar_elevado,124
+combinada,KNN,calcanhar_elevado,valgo_joelho,0
+combinada,KNN,valgo_joelho,profundidade_insuficiente,0
+combinada,KNN,valgo_joelho,inclinacao_tronco,0
+combinada,KNN,valgo_joelho,calcanhar_elevado,0
+combinada,KNN,valgo_joelho,valgo_joelho,118
+combinada,SVM,profundidade_insuficiente,profundidade_insuficiente,149
+combinada,SVM,profundidade_insuficiente,inclinacao_tronco,0
+combinada,SVM,profundidade_insuficiente,calcanhar_elevado,0
+combinada,SVM,profundidade_insuficiente,valgo_joelho,0
+combinada,SVM,inclinacao_tronco,profundidade_insuficiente,0
+combinada,SVM,inclinacao_tronco,inclinacao_tronco,122
+combinada,SVM,inclinacao_tronco,calcanhar_elevado,0
+combinada,SVM,inclinacao_tronco,valgo_joelho,0
+combinada,SVM,calcanhar_elevado,profundidade_insuficiente,0
+combinada,SVM,calcanhar_elevado,inclinacao_tronco,0
+combinada,SVM,calcanhar_elevado,calcanhar_elevado,124
+combinada,SVM,calcanhar_elevado,valgo_joelho,0
+combinada,SVM,valgo_joelho,profundidade_insuficiente,0
+combinada,SVM,valgo_joelho,inclinacao_tronco,0
+combinada,SVM,valgo_joelho,calcanhar_elevado,0
+combinada,SVM,valgo_joelho,valgo_joelho,118
+combinada,Random Forest,profundidade_insuficiente,profundidade_insuficiente,149
+combinada,Random Forest,profundidade_insuficiente,inclinacao_tronco,0
+combinada,Random Forest,profundidade_insuficiente,calcanhar_elevado,0
+combinada,Random Forest,profundidade_insuficiente,valgo_joelho,0
+combinada,Random Forest,inclinacao_tronco,profundidade_insuficiente,0
+combinada,Random Forest,inclinacao_tronco,inclinacao_tronco,122
+combinada,Random Forest,inclinacao_tronco,calcanhar_elevado,0
+combinada,Random Forest,inclinacao_tronco,valgo_joelho,0
+combinada,Random Forest,calcanhar_elevado,profundidade_insuficiente,0
+combinada,Random Forest,calcanhar_elevado,inclinacao_tronco,0
+combinada,Random Forest,calcanhar_elevado,calcanhar_elevado,124
+combinada,Random Forest,calcanhar_elevado,valgo_joelho,0
+combinada,Random Forest,valgo_joelho,profundidade_insuficiente,0
+combinada,Random Forest,valgo_joelho,inclinacao_tronco,0
+combinada,Random Forest,valgo_joelho,calcanhar_elevado,0
+combinada,Random Forest,valgo_joelho,valgo_joelho,118

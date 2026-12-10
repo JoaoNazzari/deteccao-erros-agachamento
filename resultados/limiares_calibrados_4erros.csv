@@ -1,0 +1,9 @@
+vista,erro,medida,limiar,sentido
+frontal,profundidade_insuficiente,knee_flexion_F,147.31511909114056,acima
+frontal,inclinacao_tronco,trunk_inclination_F,13.46519516334156,acima
+frontal,calcanhar_elevado,heel_rise_F,0.18736966454477721,acima
+frontal,valgo_joelho,knee_valgus_norm_F,0.28623994858020174,abaixo
+lateral,profundidade_insuficiente,knee_flexion_L,92.88733257951318,acima
+lateral,inclinacao_tronco,trunk_inclination_L,46.26867956113013,acima
+lateral,calcanhar_elevado,heel_rise_L,0.12695501168800086,acima
+lateral,valgo_joelho,knee_valgus_norm_L,-0.09562774518391495,abaixo
