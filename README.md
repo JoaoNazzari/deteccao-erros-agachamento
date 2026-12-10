@@ -4,6 +4,8 @@ Material complementar do TCC *Detecção de Erros no Agachamento com Estimativa 
 Pose e Análise Biomecânica: uma Prova de Conceito em Estudo de Caso Único*
 (Ciência da Computação, Atitus Educação).
 
+**Artigo:** [artigo/Artigo_Deteccao_Erros_Agachamento.pdf](artigo/Artigo_Deteccao_Erros_Agachamento.pdf)
+
 O repositório contém as medidas extraídas dos vídeos, o código que reproduz
 todos os resultados da tarefa de quatro erros reportados no artigo e os
 detalhes técnicos que não couberam no texto.
@@ -11,6 +13,8 @@ detalhes técnicos que não couberam no texto.
 ## Estrutura
 
 ```
+artigo/
+  Artigo_Deteccao_Erros_Agachamento.pdf  artigo do trabalho
 dados/
   medidas_por_repeticao_mediapipe.csv   medidas do fundo de cada repetição (MediaPipe), por vista
 analise/
