@@ -24,6 +24,13 @@ resultados/
   limiares_calibrados_4erros.csv        limiares das regras calibrados com todas as repetições
   hiperparametros_4erros.csv            grade testada e hiperparâmetros escolhidos em cada dobra
   importancia_permutacao_4erros.csv     importância por permutação (Random Forest)
+notebooks/                              Colabs originais usados no trabalho (saídas limpas)
+  02_analise_por_repeticao_mediapipe.ipynb   segmentação das repetições e medidas (MediaPipe)
+  04_extracao_pose_vitpose_huge.ipynb        extração e medidas com o ViTPose+-huge
+  06_comparar_estimadores_pose.ipynb         comparação MediaPipe, YOLO26x-pose e ViTPose+-huge
+  08_analises_complementares.ipynb           bootstrap, importância por permutação, regra de
+                                             valgo invertida e teste com séries corretas do autor
+  extra_extracao_pose_rtmw_x.ipynb           teste exploratório com o RTMW-x (não usado no artigo)
 figuras/
   figura_agachamento.py, figura_fluxograma.py   scripts das figuras esquemáticas do artigo
   *.png                                 figuras do artigo e todas as matrizes de confusão
@@ -50,6 +57,14 @@ São 513 repetições (23 vídeos por vista) de quatro erros executados
 deliberadamente por um único participante, o autor: profundidade insuficiente,
 inclinação excessiva do tronco, calcanhar elevado e valgo de joelho. Os vídeos
 não são distribuídos.
+
+## Notebooks
+
+Os notebooks em `notebooks/` são os Colabs em que as análises foram feitas.
+Eles leem os vídeos e CSVs a partir do Google Drive (`/content/drive/MyDrive/...`),
+então os caminhos da célula de configuração precisam ser ajustados para rodar em
+outro ambiente. As saídas foram limpas para não distribuir quadros dos vídeos.
+Os resultados do artigo podem ser reproduzidos sem o Drive pelo script abaixo.
 
 ## Como reproduzir
 
