@@ -24,7 +24,7 @@ resultados/
   limiares_calibrados_4erros.csv        limiares das regras calibrados com todas as repetições
   hiperparametros_4erros.csv            grade testada e hiperparâmetros escolhidos em cada dobra
   importancia_permutacao_4erros.csv     importância por permutação (Random Forest)
-notebooks/                              Colabs originais usados no trabalho (saídas limpas)
+notebooks/                              Colabs originais usados no trabalho, com as saídas
   02_analise_por_repeticao_mediapipe.ipynb   segmentação das repetições e medidas (MediaPipe)
   04_extracao_pose_vitpose_huge.ipynb        extração e medidas com o ViTPose+-huge
   06_comparar_estimadores_pose.ipynb         comparação MediaPipe, YOLO26x-pose e ViTPose+-huge
@@ -63,7 +63,7 @@ não são distribuídos.
 Os notebooks em `notebooks/` são os Colabs em que as análises foram feitas.
 Eles leem os vídeos e CSVs a partir do Google Drive. Os caminhos originais foram
 trocados por `/content/drive/MyDrive/SEU_PROJETO/...`, então ajuste a célula de
-configuração de cada notebook antes de rodar. As saídas foram limpas para não distribuir quadros dos vídeos.
+configuração de cada notebook antes de rodar. Os notebooks mantêm as saídas (tabelas e gráficos) da execução original.
 Os resultados do artigo podem ser reproduzidos sem o Drive pelo script abaixo.
 
 ## Como reproduzir
